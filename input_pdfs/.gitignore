@@ -1,0 +1,25 @@
+# --- Python & Venv ---
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# --- Environment Variables (CRITICAL: Contains your passwords) ---
+.env
+.env.local
+
+# --- Project Temporary Data ---
+temp_data/
+temp_audio/
+*.mp3
+*.jpg
+*.json
+
+# --- IDE Settings ---
+.vscode/
+.idea/
+
+# --- OS Generated ---
+Thumbs.db
+.DS_Store
